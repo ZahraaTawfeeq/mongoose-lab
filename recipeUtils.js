@@ -38,7 +38,8 @@ async function getRecipeById(id) {
 // update Recipe
 async function updateRecipe(recipeId, newRecipeData) {
     try {
-        const updatedRecipe = await Recipe.findByIdAndUpdate(recipeId, newRecipeData,{ new: true })
+        const updatedRecipe = await Recipe.findByIdAndUpdate(recipeId, newRecipeData, { new: true })
+        console.log(updatedRecipe)
     } catch (err) {
         console.log('Cannot update recipe: ', err)
     }
