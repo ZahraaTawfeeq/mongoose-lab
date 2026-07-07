@@ -53,6 +53,7 @@ getAllRecipes()
 
 // View recipe by id
 getRecipeById(vanillaId)
+// OR getRecipeById('6a4cee08945a063baa792c11')
 
 
 // Update Recipe
